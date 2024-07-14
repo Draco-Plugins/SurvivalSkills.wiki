@@ -1,1 +1,1 @@
-| Main Page | Skills | Commands |
+| [Main Page](https://github.com/Sir-Draco/SurvivalSkills/wiki) | Skills | Commands |
