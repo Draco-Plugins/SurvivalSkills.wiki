@@ -1,5 +1,9 @@
 # Skills
 | [Building](https://github.com/Sir-Draco/SurvivalSkills/wiki/Building) | Crafting | Exploring | Farming | Fighting | Fishing | Mining | Main | Death Skill |
+
+## Rewards
+Each skill has unique rewards and crafting recipes that are unlocked by leveling the skills up. You can see the rewards for each skill by clicking the links above.
+
 ## Experience
 Each level is based on a logarithmic scale cumulating 1,000,000 XP for level 100. The function is as follows:
 
