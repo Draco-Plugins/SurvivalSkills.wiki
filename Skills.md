@@ -1,5 +1,5 @@
 # Skills
-| Building | Crafting | Exploring | Farming | Fighting | Fishing | Mining | Main | Death Skill |
+| [Building](https://github.com/Sir-Draco/SurvivalSkills/wiki/Building) | Crafting | Exploring | Farming | Fighting | Fishing | Mining | Main | Death Skill |
 ## Experience
 Each level is based on a logarithmic scale cumulating 1,000,000 XP for level 100. The function is as follows:
 
