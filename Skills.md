@@ -3,7 +3,7 @@
 ## Experience
 Each level is based on a logarithmic scale cumulating 1,000,000 XP for level 100. The function is as follows:
 
-![Formula](https://quicklatex.com/cache3/30/ql_309294333b402b8ab6f2e7f209575230_l3.png)
+![CodeCogsEqn](https://github.com/user-attachments/assets/a731a105-30f1-403e-98c6-08c86bf16b40)
 
 Experience is gathered by performing actions that correlate to each skill. Building is placing blocks, Crafting is crafting, Exploring is any movement, Farming is breaking and placing crops, Fighting is killing mobs and bosses, Fishing is fishing, and Mining is breaking blocks. The main skill earns 1/7 the XP gained for any other skill. So, 70 XP gained in Mining would be 7 XP for the Main skill. This means the Main skill is an average of all the other skills. The Death skill is also different and not based on XP. Instead, it is based simply on the number of deaths a player has.
 
