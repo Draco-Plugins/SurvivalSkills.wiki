@@ -9,11 +9,17 @@ Each level is based on a logarithmic scale cumulating 1,000,000 XP for level 100
 
 ![CodeCogsEqn](https://github.com/user-attachments/assets/a731a105-30f1-403e-98c6-08c86bf16b40)
 
-Experience is gathered by performing actions that correlate to each skill. Building is placing blocks, Crafting is crafting, Exploring is any movement, Farming is breaking and placing crops, Fighting is killing mobs and bosses, Fishing is fishing, and Mining is breaking blocks. The main skill earns 1/7 the XP gained for any other skill. So, 70 XP gained in Mining would be 7 XP for the Main skill. This means the Main skill is an average of all the other skills. The Death skill is also different and not based on XP. Instead, it is based simply on the number of deaths a player has.
+Experience is gained by performing actions that correlate to each skill. **Building** is placing blocks, **Crafting** is creating items using the 2x2 or 3x3 crafting grid, **Exploring** is any movement, **Farming** is harvesting crops, planting crops, and logging, **Fighting** is killing mobs and bosses, **Fishing** is using the fishing rod to catch items and fish, and **Mining** is breaking blocks. The **Main** skill earns 1/7<sup>th</sup> of the XP gained from any other skill. So, 70 XP gained in Mining would be 7 XP for the Main skill. This means the Main skill is an average of all the other skills with the exception of the Death skill. The **Death** skill is _not_ based on XP. Instead, it is based simply on the number of deaths a player has.
 
-By default, XP is shown on the right side of the screen as shown below. A popup action notice will trigger every time an action that results in XP gain is taken. These both can be enabled or disabled using _**/togglescoreboard**_
+By default, XP is shown on the right side of the screen as shown below. 
 
-*PICTURE HERE*
+![image](https://github.com/user-attachments/assets/f34f40e7-c705-4c7c-afd9-80b0cd5792e9)
+
+A popup action notice will trigger every time an action that results in XP gain is performed.
+
+![popupforxp](https://github.com/user-attachments/assets/06d310df-eb7a-48c0-b5f2-1e5996017ba8)
+
+These both can be enabled or disabled using _**/togglescoreboard**_
 
 Exponential XP system coming soon...
 
@@ -23,12 +29,15 @@ Exponential XP system coming soon...
 | --- | --- | --- |
 | Building | Placing Blocks | 10 |
 | Crafting | Crafting Anything | 15 |
-| Exploring | Travelling 50 Blocks | 50 |
-| Farming | Breaking a Crop | 5 |
-| Farming | Placing a seed | 2.5 |
+| Exploring | Traveling 50 Blocks | 50 |
+| Farming | Harvesting a Crop | 5 |
+| Farming | Logging | 5 |
+| Farming | Planting a Seed | 2.5 |
 | Fighting | Killing a Mob | Varies |
-| Fishing | Successfully Catch | 50 |
+| Fishing | Successful Catch | 50 |
 | Mining | Breaking a Block | Varies |
+| Main | Gaining XP in Other Skills | 1/7<sup>th</sup> of earned XP |
+| Death | Dying | No XP Gain |
 
 ## Tips for Leveling Up
-Each skill has systems in place that make it easier to grind XP for that particular skill. For example, the mining skill has vein-miner as an unlockable reward. This can be used to place and break blocks that give lots of XP like diamond ore and obsidian to more quickly increase XP gain. Finding and using all of the different tactics is part of the fun.
+Each skill has systems in place that make it easier to earn XP for that particular skill. For example, the mining skill has vein-miner as an unlockable reward. This can be used to place and break blocks that give lots of XP, such as diamond ore and obsidian, to increase XP faster. Finding and using all of the different tactics is part of the fun of Survival Skills.
