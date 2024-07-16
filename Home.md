@@ -7,4 +7,4 @@ This plugin adds 8 major skills to the game and one minor skill. These skills in
 ## Links
 | [Skills](https://github.com/Sir-Draco/SurvivalSkills/wiki/Skills) | [Building](https://github.com/Sir-Draco/SurvivalSkills/wiki/Building) | Crafting | Exploring | Farming | Fighting | Fishing | Main | Death Skill |
 
-Trophies | Bosses | Commands | Customization | 
+| Trophies | Bosses | Commands | Customization | 
