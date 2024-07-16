@@ -23,6 +23,8 @@ The crafting skill is meant to make crafting a faster and more enjoyable experie
 
 The Enchanted Gapple is a recipe that unlocks once the player has reached building skill level 50. The Enchanted Gapple is crafted by surrounding a golden apple with 8 gold blocks in a crafting table as seen below. The Enchanted Gapple grants the following upon consumption: restores 4 hunger, grants Absorption IV for 2 minutes, grants Regeneration II for 20 seconds, Fire Resistance I for 5 minutes, and grants Resistance I for 5 minutes.
 
+Enchanted Gapple Recipe:
+
 ![image](https://github.com/user-attachments/assets/c93eac25-7fac-4792-a315-6acf6edebb27)
 
 
