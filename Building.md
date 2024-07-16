@@ -1,7 +1,6 @@
 # Building
-The building skill is meant to improve quality of life and ease some of the usual annoyances that players encounter that stop them from building their masterpieces in survival. XP and levels for the building skill is gained from placing any block that is not considered crops by the farming skill. 
+The building skill is meant to improve quality of life and ease some of the usual annoyances that players encounter that stop them from building their masterpieces in survival. XP and levels for the building skill is gained from placing any block that is not considered crops by the farming skill. The building skill tree has 16 unlockable rewards as seen below. 
 
-*PICTURE HERE*
 
 ## Rewards
 | Reward | Level | Information |
@@ -23,8 +22,13 @@ The building skill is meant to improve quality of life and ease some of the usua
 | Block Return X | 90 | 50% chance of getting a building block back when placed |
 | Flight IV | 100 | Creative mode flight speed, infinite duration, no cooldown |
 
+The Auto Sort Wand is a recipe that unlocks once the player has reached building skill level 24. The Auto Sort Wand is made up of 4 chests, 4 redstone comparators, and one blaze rod as seen below. The resulting item is a blaze rod titled "Sort Wand". The Auto Sort Wand does not have durability.
+
+![image](https://github.com/user-attachments/assets/37da89e5-10a4-4512-a0c0-4b7a12aacb9f)
+
+
 ## Block Return
-Here is the list of blocks that won't be returned to the player when placed:
+Here is the list of blocks that **will not** have the chance to be duplicated when placed:
 
 + Ancient Debris  
 + Anvil  
