@@ -1,5 +1,5 @@
 # Skills
-| [Building](https://github.com/Sir-Draco/SurvivalSkills/wiki/Building) | Crafting | Exploring | Farming | Fighting | Fishing | Mining | Main | Death Skill |
+| [Building](https://github.com/Sir-Draco/SurvivalSkills/wiki/Building) | [Crafting](https://github.com/Draco-Plugins/SurvivalSkills/wiki/Crafting) | Exploring | Farming | Fighting | Fishing | Mining | Main | Death Skill |
 
 ## Rewards
 Each skill has unique rewards and crafting recipes that are unlocked by leveling the skills up. You can see the rewards for each skill by clicking the links above.
@@ -9,7 +9,7 @@ Each level is based on a logarithmic scale cumulating 1,000,000 XP for level 100
 
 ![CodeCogsEqn](https://github.com/user-attachments/assets/a731a105-30f1-403e-98c6-08c86bf16b40)
 
-Experience is gained by performing actions that correlate to each skill. **Building** is placing blocks, **Crafting** is creating items using the 2x2 or 3x3 crafting grid, **Exploring** is any movement, **Farming** is harvesting crops, planting crops, and logging, **Fighting** is killing mobs and bosses, **Fishing** is using the fishing rod to catch items and fish, and **Mining** is breaking blocks. The **Main** skill earns 1/7<sup>th</sup> of the XP gained from any other skill. So, 70 XP gained in Mining would be 7 XP for the Main skill. This means the Main skill is an average of all the other skills with the exception of the Death skill. The **Death** skill is _not_ based on XP. Instead, it is based simply on the number of deaths a player has. Additionally, players by default start with a max level of 10. This max level cap can be increased by crafting items known as **Trophies**. 
+Experience is gained by performing actions that correlate to each skill. **[Building](https://github.com/Sir-Draco/SurvivalSkills/wiki/Building)** is placing blocks, **[Crafting](https://github.com/Draco-Plugins/SurvivalSkills/wiki/Crafting)** is creating items using the 2x2 or 3x3 crafting grid, **Exploring** is any movement, **Farming** is harvesting crops, planting crops, and logging, **Fighting** is killing mobs and bosses, **Fishing** is using the fishing rod to catch items and fish, and **Mining** is breaking blocks. The **Main** skill earns 1/7<sup>th</sup> of the XP gained from any other skill. So, 70 XP gained in Mining would be 7 XP for the Main skill. This means the Main skill is an average of all the other skills with the exception of the Death skill. The **Death** skill is _not_ based on XP. Instead, it is based simply on the number of deaths a player has. Additionally, players by default start with a max level of 10. This max level cap can be increased by crafting items known as **Trophies**. 
 
 By default, XP is shown on the right side of the screen as shown below. 
 
