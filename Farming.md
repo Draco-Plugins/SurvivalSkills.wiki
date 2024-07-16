@@ -9,7 +9,7 @@
 | Health II | 20 |  You now have 12 hearts |
 | Double Crops II | 25 |  You now have a 50% chance of getting double crops |
 | Unlimited Bone Meal | 30 | Craftable item |
-| Auto Eat | 35 | /autoeat will automatically eat food from your inventory when hungry
+| Auto Eat | 35 | /autoeat will automatically eat food from your inventory when you are hungry
 | Health III | 40 |  You now have 13 hearts |
 | Health IV | 45 |  You now have 14 hearts |
 | Harvester | 50 | Craftable item |
