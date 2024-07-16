@@ -1,5 +1,5 @@
 # Building
-The building skill is meant to ease some of the usual annoyances that players have that stop them from building their masterpieces in survival
+The building skill is meant to improve quality of life and ease some of the usual annoyances that players encounter that stop them from building their masterpieces in survival. XP and levels for the building skill is gained from placing any block that is not considered crops by the farming skill. 
 
 *PICTURE HERE*
 
