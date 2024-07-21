@@ -24,3 +24,16 @@
 | Critical II | 95 | You now have a 20% chance of doing double damage |
 | Berserker VII | 100 | Berserker mode lasts for 10 seconds with a cooldown of 15 seconds |
  
+### Giant Summoner Egg
+
+![image](https://github.com/user-attachments/assets/998572f7-51e2-47db-879c-015a06a40182)
+
+### Brood Mother Summoner Egg
+
+![image](https://github.com/user-attachments/assets/e8fd7f2e-e5c8-4096-89ee-8cb86947a134)
+
+### Villager Summoner Egg
+
+![image](https://github.com/user-attachments/assets/086713c4-b79e-421a-ae3c-3a9327a157cc)
+
+
