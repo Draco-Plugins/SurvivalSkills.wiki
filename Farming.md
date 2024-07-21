@@ -1,4 +1,5 @@
 # Farming
+Farming is a skill that rewards players for planting seeds, harvesting crops, and logging trees. The buffs from this skill includes permanent increases in health, the ability to make farming more efficient, effects on the hunger bar, and several craftable recipes as detailed below. 
 
 ## Rewards
 | Reward | Level | Information |
@@ -23,3 +24,11 @@
 | Health IX | 90 |  You now have 19 hearts |
 | Health X | 95 | You now have 20 hearts |
 | No Hunger | 100 | You no longer need to eat food |
+
+###Watering Can
+Watering Can is a craftable recipe that unlocks when the player reaches farming level 15. The Water Can is made using 7 Lapis Lazusi blocks, one nautilus shell, and one water bucket. The resulting item takes shape in the form of a prismarine shard arranged as seen below. The first three columns show the crafting recipe in the 3x3 crafting grid while the fourth column shows the resulting item. Right-clicking with the Watering Can allows players to quickly grow crops in a 5x5 area. 
+
+
+###Unlimited Bone Meal
+
+###Harvester
