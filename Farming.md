@@ -28,7 +28,14 @@ Farming is a skill that rewards players for planting seeds, harvesting crops, an
 ###Watering Can
 Watering Can is a craftable recipe that unlocks when the player reaches farming level 15. The Water Can is made using 7 Lapis Lazusi blocks, one nautilus shell, and one water bucket. The resulting item takes shape in the form of a prismarine shard arranged as seen below. The first three columns show the crafting recipe in the 3x3 crafting grid while the fourth column shows the resulting item. Right-clicking with the Watering Can allows players to quickly grow crops in a 5x5 area. 
 
+![image](https://github.com/user-attachments/assets/b5c17564-5c73-480b-b87c-d76298fae43d)
+
 
 ###Unlimited Bone Meal
 
+![image](https://github.com/user-attachments/assets/4c5ba5c2-aaa3-46f4-840c-7f1521b191ba)
+
+
 ###Harvester
+
+![image](https://github.com/user-attachments/assets/1825a69d-84c6-4631-9adc-94e094e52428)
