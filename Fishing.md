@@ -31,7 +31,7 @@
 | Legendary Loot I | 56 | You now have a 0.5% chance of getting legendary fishing loot
 | Experience V | 60 | You earn 50% more experience from all sources
 | Faster Fishing IV | 62 | Your base fishing speed has been increased even more
-| Perma Trash II | 64 | 
+| Perma Trash II | 64 | Your perma trash inventory has increased!
 | Fishing Line III | 65 | You not get the equivalent of 5 fishing rods
 | Rare Loot V | 66 | You now have a 40% chance of getting rare fishing loot
 | Experience VI | 68 | You earn 60% more experience from all sources
