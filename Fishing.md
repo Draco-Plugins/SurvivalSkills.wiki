@@ -25,7 +25,7 @@
 | Faster Fishing III | 40 | Your base fishing speed has been increased even more
 | Experience IV | 42 | You earn 40% more experience from all sources
 | Epic Loot II | 46 | You now have a 3% chance of getting epic fishing loot
-| Perma Trash | 48 | 
+| Perma Trash | 48 | You can now use /permatrash to automatically trash items that you pick up
 | Water Breathing II | 50 | Water breathing now lasts 30 minutes with a cooldown of 30 minutes
 | Rare Loot IV | 52 | You now have a 35% chance of getting rare fishing loot
 | Legendary Loot I | 56 | You now have a 0.5% chance of getting legendary fishing loot
